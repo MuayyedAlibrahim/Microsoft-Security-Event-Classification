@@ -1,6 +1,6 @@
-# 📊 Veri Analizi ve Model Açıklanabilirliği Projesi
+# Microsoft Güvenlik Olayları Sınıflandırması
 
-Bu proje, Python ve Jupyter Notebook kullanılarak veri analizi ve model açıklanabilirliği üzerine odaklanmaktadır. Proje kapsamında sadece veriler analiz edilmemiş, aynı zamanda oluşturulan modelin kararlarını açıklamak için **LIME** ve **SHAP** araçları da kullanılmıştır.
+Bu proje, Python ve Jupyter Notebook kullanılarak veri analizi ve model açıklanabilirliği üzerine odaklanmaktadır. Proje kapsamında modelin kararlarını açıklamak için **LIME** ve **SHAP** araçları da kullanılmıştır.
 
 ## 📁 Dosyalar
 
@@ -34,7 +34,7 @@ Bu proje, Python ve Jupyter Notebook kullanılarak veri analizi ve model açıkl
    - **SHAP (SHapley Additive exPlanations)** ile model genelinde hangi değişkenlerin nasıl etkili olduğu görselleştirildi  
    - Bu sayede modelin neden belirli kararlar verdiği şeffaf bir şekilde anlaşılmış oldu
 
-## 🛠️ Gereksinimler
+##  Gereksinimler
 
 - Python 3.7+
 - pandas  
