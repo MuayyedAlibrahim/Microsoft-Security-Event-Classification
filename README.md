@@ -1,6 +1,6 @@
 # Microsoft Güvenlik Olayları Sınıflandırması
 
-Bu proje, Python ve Jupyter Notebook kullanılarak veri analizi ve model açıklanabilirliği üzerine odaklanmaktadır. Proje kapsamında modelin kararlarını açıklamak için **LIME** ve **SHAP** araçları da kullanılmıştır.
+Bu proje, Python ve Jupyter Notebook kullanılarak veri analizi ve model açıklanabilirliği üzerine odaklanmaktadır. Proje kapsamında modelin kararlarını açıklamak için **LIME** ve **SHAP** **(Açıklayıcı Yapayzeka)** araçları da kullanılmıştır.
 
 ## 📁 Dosyalar
 
